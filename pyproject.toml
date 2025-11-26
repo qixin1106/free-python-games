@@ -29,6 +29,9 @@ classifiers = [
     "Topic :: Games/Entertainment :: Turn Based Strategy",
 ]
 dynamic = ["version"]
+dependencies = [
+    "pylint>=2.13.9",
+]
 
 [project.scripts]
 freegames = "freegames.__main__:main"
